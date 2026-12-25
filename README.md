@@ -2,6 +2,10 @@
 
 Authoritative remake of the 1987 classic built with modern C++20, a lightweight ECS engine, and a UDP-first protocol. The workspace provides both a headless server simulation and an SFML client renderer that connect through a strict binary protocol.
 
+<p align="center">
+  <img src="docs/images/gameplay.webp" alt="R-Type gameplay: the ship fires at enemies in level 1, then faces the level 2 and level 3 bosses" width="100%">
+</p>
+
 ## Highlights
 - Client/server split with an authoritative simulation loop and thin presentation client.
 - Binary UDP protocol with explicit headers, serialization helpers, and bounds checking.
